@@ -1,0 +1,2 @@
+PhysioWOz is built in parallel with PhysioADAPT and is also an Open-source project. This project is also built in Unity 3D Game Engine.
+The PhysioWOz contains three main modules, the Connector, the Data Exporter and the Manager. Their responsabilities are very similar as the ones found in PhysioADAPT.
